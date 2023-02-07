@@ -1,4 +1,1 @@
-
-
-
-![User stories](https://user-images.githubusercontent.com/117790219/217338499-12cf14d0-157e-47cf-9853-d24752e4a3e2.png)
+![User stories](https://user-images.githubusercontent.com/117790219/217344800-67919c29-981d-46e9-b224-319864a35d50.png)
