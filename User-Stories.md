@@ -19,4 +19,12 @@ Accepted Criteria: Text boxes for payment information and address, confirm order
 
 ### 05 | Logged in buyer can return product | If a buyer receives a broken product they may return it
 As a buyer, I want to be able to return a product of it is broken when I receive it               
-         Accepted Criteria: 
+         Accepted Criteria: Return item button, text box for item name and return reason, self adjusting count on return of items
+
+### 06 | Seller can add parts to the site | Individuals that are verified sellers can add items to the site
+As a seller I want to be able to sell my computer parts so that I can get money                          
+Accepted Criteria: Authenticate sellers, Text boxes for product details like cost, name, category,
+
+### 07 | New user | New users must create account to sell but can buy unauthenticated
+As a user I want to be able to use TechTonic so that I can buy or sell computer parts                  
+                  Accepted Criteria: Upon arrival at the site, prompt users to create an account/ sign in, If not signed in only allow to buy
