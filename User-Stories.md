@@ -27,4 +27,5 @@ Accepted Criteria: Authenticate sellers, Text boxes for product details like cos
 
 ### 07 | New user | New users must create account to sell but can buy unauthenticated
 As a user I want to be able to use TechTonic so that I can buy or sell computer parts                  
-                  Accepted Criteria: Upon arrival at the site, prompt users to create an account/ sign in, If not signed in only allow to buy
+                  Accepted Criteria: Upon arrival at the site, prompt users to create an account/ sign in, If not signed in only allow to buy, logout
+                  when wanted
