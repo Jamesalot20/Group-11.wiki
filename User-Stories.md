@@ -43,15 +43,27 @@ As a buyer, I want to be able to return a product of it is broken when I receive
          Accepted Criteria: Return item button, text box for item name and return reason, self adjusting count on return of items
 ### Task Breakdown
 1. Return product UI
-2.
+2. List of purchased products
+3. Intuitive return button next to purchases
+High Priority
 
 ### 06 | Seller can add parts to the site | Individuals that are verified sellers can add items to the site
 As a seller I want to be able to sell my computer parts so that I can get money                          
 Accepted Criteria: Authenticate sellers, Text boxes for product details like cost, name, category,
 ### Task Breakdown
+1. Add parts UI
+2. Cost, name, category box
+3. Accept user input
+4. Add product to product database
+High Priority
 
 ### 07 | New user | New users must create account to sell but can buy unauthenticated
 As a user I want to be able to use TechTonic so that I can buy or sell computer parts                  
                   Accepted Criteria: Upon arrival at the site, prompt users to create an account/ sign in, If not signed in only allow to buy, logout
                   when wanted
 ### Task Breakdown
+1. UI to create account
+2. Input user account information
+3. Accept user input
+4. Add user to user database
+High Priority
