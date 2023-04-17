@@ -12,7 +12,8 @@ High priority
 
 ### Acceptance Testing
 1. Admin logs in
-2. 
+2. Admin selects user page
+3. Admin deletes user
 
 ### 02 | Admin Remove Listing | Admins can remove items (illegal/fake...etc.)
 As an Admin I want to be able to remove products that are up for sale as I see fit                     
@@ -26,7 +27,8 @@ High Priority
 ### Acceptance Testing
 
 1. Admin logs in.
-2.
+2. Admin goes to listings page.
+3. Admin clicks remove listing.
 
 ### 03 | Logged in Buyer Search for parts | Logged in buyer can search for parts to buy
 As a buyer, I want to be able to search for parts so that I can quickly find everything I am looking for              
@@ -40,6 +42,8 @@ High Priority
 ### Acceptance Testing
 1. Buyer logs in
 2. Buyer clicks on search bar
+3. Buyer types in part and enters
+4. Products are displayed
 
 ### 04 | Logged in Buyer Add Payment information | Logged in buyer can complete the transaction
 As a buyer, I want to be able to easily add my payment and address information so I can buy and receive my parts     
@@ -52,7 +56,7 @@ Accepted Criteria: Text boxes for payment information and address, confirm order
 High Priority
 
 ### Acceptance Testing
-1.Buyer logs in
+1. Buyer logs in
 2. Buyer adds item to cart
 3. Buyer selects "Checkout"
 4. Buyer clicks on boxes and enters information
@@ -68,7 +72,9 @@ High Priority
 
 ### Acceptance Testing
 1. Buyer logs in
-2.
+2. Selects return product page
+3. Fills out reason and other information
+4. Hit return
 
 ### 06 | Seller can add parts to the site | Individuals that are verified sellers can add items to the site
 As a seller I want to be able to sell my computer parts so that I can get money                          
@@ -84,6 +90,7 @@ High Priority
 1. Seller logs in
 2. Seller selects add product
 3. Seller details product information
+4. Click add product
 
 ### 07 | New user | New users must create account to sell but can buy unauthenticated
 As a user I want to be able to use TechTonic so that I can buy or sell computer parts                  
