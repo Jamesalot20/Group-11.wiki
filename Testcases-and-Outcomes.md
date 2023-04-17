@@ -15,3 +15,5 @@
 ![buyer order history](https://user-images.githubusercontent.com/123522216/232368314-de05d5d5-a43a-4bb3-bf10-5912e712b022.png)
 ## Admin delete's product
 ![delete product by admin](https://user-images.githubusercontent.com/123522216/232380713-b97d40d2-282b-4bfa-91b3-91ff4f2fe20f.png)
+## Buyer purchase's product which creates order
+![create new order](https://user-images.githubusercontent.com/123522216/232380949-6264836d-fa60-40ec-b47c-ca90a2edd211.png)
