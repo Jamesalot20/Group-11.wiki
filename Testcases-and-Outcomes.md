@@ -13,3 +13,5 @@
 ![Admin can ban user](https://user-images.githubusercontent.com/123522216/232368229-546b32ec-54b5-4faf-9ba6-93bcc7d4aae9.png)
 ## Buyer views order history
 ![buyer order history](https://user-images.githubusercontent.com/123522216/232368314-de05d5d5-a43a-4bb3-bf10-5912e712b022.png)
+## Admin delete's product
+![delete product by admin](https://user-images.githubusercontent.com/123522216/232380713-b97d40d2-282b-4bfa-91b3-91ff4f2fe20f.png)
